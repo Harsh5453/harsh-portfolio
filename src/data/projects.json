@@ -1,0 +1,60 @@
+[
+  {
+    "name": "ShareUp",
+    "url": "https://share-up-roan.vercel.app/",
+    "repo": "https://github.com/Harsh5453/ShareUp",
+    "description": "A peer-to-peer marketplace for renting things from people nearby.",
+    "tags": [
+      "Spring Boot",
+      "MongoDB",
+      "React"
+    ],
+    "alt": "Camera equipment for rent",
+    "image": "/work0.webp",
+    "screen": "/screen0.webp",
+    "story": [
+      "How do you keep one item from showing up as available after someone has rented it?",
+      "On our three-person C-DAC team, we split accounts, listings and rentals into separate services. Owners review requests, approve rentals and verify a return photo before listing an item again.",
+      "MySQL stores accounts. MongoDB holds the listings and rental history. The React client sends a JWT with authenticated requests.",
+      "I worked on Spring Boot APIs, JWT access checks and the React integration. I tested the request and return flows with Postman."
+    ]
+  },
+  {
+    "name": "GymOS",
+    "url": "https://gymos-beta-eight.vercel.app/",
+    "repo": "https://github.com/Harsh5453/gymOS",
+    "description": "A dashboard prototype for running the front desk of a gym.",
+    "tags": [
+      "Dashboard",
+      "UI prototype"
+    ],
+    "alt": "Dumbbell rack in a gym",
+    "image": "/work1.webp",
+    "screen": "/screen1.webp",
+    "story": [
+      "What does a gym manager need to see when someone walks in?",
+      "I designed this prototype around the front desk. It brings member check-ins, plans and payment status together, with a floor view for checking equipment availability.",
+      "The floor view groups equipment by zone so a staff member can locate a machine without scanning a long list. I used React state to connect the plan builder and the dashboard."
+    ]
+  },
+  {
+    "name": "LeadVexa",
+    "url": "https://lead-vexa.vercel.app/",
+    "repo": "https://github.com/Harsh5453/LeadVexa",
+    "description": "A receptionist demo that helps home service teams track new enquiries.",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Vite"
+    ],
+    "alt": "Customer service agent at a desk",
+    "image": "/work2.webp",
+    "screen": "/screen2.webp",
+    "story": [
+      "What happens to a customer enquiry after a missed call?",
+      "This interactive demo follows sample leads through a pipeline. A slider lets a business owner explore how the value of recovered enquiries changes with their assumptions.",
+      "I used React for the interface and Framer Motion for the transitions.",
+      "I kept the sales pipeline and calculator separate so visitors can distinguish sample enquiries from estimates. The interface demonstrates the workflow using simulated calls."
+    ]
+  }
+]

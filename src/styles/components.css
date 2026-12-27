@@ -1,0 +1,33 @@
+.logo {
+  display: block;
+  width: 23px;
+  height: 23px;
+}
+.night .logo {
+  filter: invert(1);
+}
+.stack .logo {
+  width: 1.35em;
+  height: 1.35em;
+  opacity: 0.78;
+}
+.stack span:hover {
+  color: var(--green);
+}
+.traceText {
+  animation: enter 0.3s;
+}
+#steps button {
+  font-weight: 550;
+}
+#commands {
+  min-height: 50px;
+}
+#pushes a {
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion {
+    display: none;
+  }
+}
